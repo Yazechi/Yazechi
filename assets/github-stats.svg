@@ -16,11 +16,11 @@
 <rect class="bg" x="0.5" y="0.5" width="419" height="209" rx="6"/>
 <text class="title" x="24" y="36">Yazechi - GitHub Statistics</text>
 <text class="label" x="24" y="70">Total stars earned</text>
-<text class="value" x="396" y="70" text-anchor="end">3</text>
+<text class="value" x="396" y="70" text-anchor="end">6</text>
 <text class="label" x="24" y="98">Total commits (public)</text>
-<text class="value" x="396" y="98" text-anchor="end">122</text>
+<text class="value" x="396" y="98" text-anchor="end">129</text>
 <text class="label" x="24" y="126">Public repositories</text>
-<text class="value" x="396" y="126" text-anchor="end">8</text>
+<text class="value" x="396" y="126" text-anchor="end">9</text>
 <text class="label" x="24" y="154">Followers</text>
 <text class="value" x="396" y="154" text-anchor="end">4</text>
 <text class="label" x="24" y="182">Total forks</text>
