@@ -16,28 +16,28 @@
 <rect class="bg" x="0.5" y="0.5" width="419" height="247" rx="6"/>
 <text class="title" x="24" y="36">Most Used Languages</text>
 <rect class="track" x="24" y="50" width="372" height="8" rx="4"/>
-<rect x="24.0" y="50" width="125.1" height="8" fill="#f1e05a"/>
-<rect x="149.1" y="50" width="96.0" height="8" fill="#e34c26"/>
-<rect x="245.1" y="50" width="88.3" height="8" fill="#4f5d95"/>
-<rect x="333.4" y="50" width="23.5" height="8" fill="#178600"/>
-<rect x="356.9" y="50" width="20.5" height="8" fill="#563d7c"/>
-<rect x="377.3" y="50" width="18.7" height="8" fill="#8b949e"/>
+<rect x="24.0" y="50" width="113.6" height="8" fill="#f1e05a"/>
+<rect x="137.6" y="50" width="87.2" height="8" fill="#e34c26"/>
+<rect x="224.8" y="50" width="80.2" height="8" fill="#4f5d95"/>
+<rect x="305.0" y="50" width="51.0" height="8" fill="#8b949e"/>
+<rect x="356.1" y="50" width="21.3" height="8" fill="#178600"/>
+<rect x="377.4" y="50" width="18.6" height="8" fill="#563d7c"/>
 <circle cx="30" cy="85" r="5" fill="#f1e05a"/>
 <text class="label" x="44" y="90">JavaScript</text>
-<text class="value" x="396" y="90" text-anchor="end">33.1%</text>
+<text class="value" x="396" y="90" text-anchor="end">30.1%</text>
 <circle cx="30" cy="113" r="5" fill="#e34c26"/>
 <text class="label" x="44" y="118">HTML</text>
-<text class="value" x="396" y="118" text-anchor="end">25.4%</text>
+<text class="value" x="396" y="118" text-anchor="end">23.1%</text>
 <circle cx="30" cy="141" r="5" fill="#4f5d95"/>
 <text class="label" x="44" y="146">PHP</text>
-<text class="value" x="396" y="146" text-anchor="end">23.4%</text>
-<circle cx="30" cy="169" r="5" fill="#178600"/>
-<text class="label" x="44" y="174">C#</text>
-<text class="value" x="396" y="174" text-anchor="end">6.2%</text>
-<circle cx="30" cy="197" r="5" fill="#563d7c"/>
-<text class="label" x="44" y="202">CSS</text>
-<text class="value" x="396" y="202" text-anchor="end">5.4%</text>
-<circle cx="30" cy="225" r="5" fill="#8b949e"/>
-<text class="label" x="44" y="230">Kotlin</text>
+<text class="value" x="396" y="146" text-anchor="end">21.3%</text>
+<circle cx="30" cy="169" r="5" fill="#8b949e"/>
+<text class="label" x="44" y="174">Kotlin</text>
+<text class="value" x="396" y="174" text-anchor="end">13.5%</text>
+<circle cx="30" cy="197" r="5" fill="#178600"/>
+<text class="label" x="44" y="202">C#</text>
+<text class="value" x="396" y="202" text-anchor="end">5.7%</text>
+<circle cx="30" cy="225" r="5" fill="#563d7c"/>
+<text class="label" x="44" y="230">CSS</text>
 <text class="value" x="396" y="230" text-anchor="end">4.9%</text>
 </svg>
